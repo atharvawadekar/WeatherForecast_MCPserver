@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "weather": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "/Users/atharvawadekar/Desktop/Projects/WeatherMCP/dist/index.js"
+      ]
+    }
+  }
+}
